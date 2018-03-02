@@ -5,17 +5,18 @@
 ## Triage of the Test Failures
 Here is a break down of the test failures and their cause.
 ### Invalid Code
-* class_assign_1.f08 (WHY?)
+* class_assign_1.f08 ([#7](https://github.com/nncarlson/gfortran.dg/issues/7))
 * defined_assignment_5.f90 ([#8](https://github.com/nncarlson/gfortran.dg/issues/8), [PR84093](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84093))
 * extends_2.f03 ([#8](https://github.com/nncarlson/gfortran.dg/issues/8), [PR84093](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84093))
 * ieee/ieee_8.f90 ([#21](https://github.com/nncarlson/gfortran.dg/issues/21))
 * impl_do_var_data.f90 ([#18](https://github.com/nncarlson/gfortran.dg/issues/18))
 * pdt_20.f03 ([#20](https://github.com/nncarlson/gfortran.dg/issues/10), [PR84119](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84119))
 * pdt_22.F03 ([#19](https://github.com/nncarlson/gfortran.dg/issues/19), [PR84143](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84143))
-* pdt_23.F03 ([#12](https://github.com/nncarlson/gfortran.dg/issues/12), [PR84143](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84143))
+* pdt_23.F03 ([#12](https://github.com/nncarlson/gfortran.dg/issues/12), [PR84143](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84143); [#11](https://github.com/nncarlson/gfortran.dg/issues/11), [PR84120](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84120))
 * pdt_27.f03 ([#13](https://github.com/nncarlson/gfortran.dg/issues/13))
-* pdt_3.f03 (WHY?)
+* pdt_3.f03 ([#11](https://github.com/nncarlson/gfortran.dg/issues/11), [PR84120](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84120))
 * pdt_5.f03 ([#15](https://github.com/nncarlson/gfortran.dg/issues/15), [PR84122](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84122))
+* proc_ptr_comp_45.f90 ([#23](https://github.com/nncarlson/gfortran.dg/issues/23))
 
 ### NAG Compiler Errors
 * dtio_8.f90
@@ -75,6 +76,7 @@ I'm unclear on NAG's level of support of coarrays.
 ### Unsupported Standard Language Features
 #### [F03] Pointer function function result
 * proc_ptr_12.f90
+* proc_ptr_47.f90
 * proc_ptr_result_1.f90
 * proc_ptr_result_3.f90
 * proc_ptr_result_6.f90
@@ -125,11 +127,13 @@ I'm unclear on NAG's level of support of coarrays.
 * assumed_rank_7.f90
 * assumed_rank_bounds_1.f90
 * assumed_rank_bounds_2.f90
+* pr84088.f90 (also assumed type)
 * unlimited_polymorphic_1.f03
 * sizeof_4.f90
 
 ### Unsupported GFortran Language Extensions
 #### Intrinsic Functions
+* and_or_xor.f90 (and, or, xor logical functions)
 * backtrace_1.f90 (backtrace)
 * boz_11.f90 (complex intrinsic)
 * c_sizeof_1.f90 (sizeof)

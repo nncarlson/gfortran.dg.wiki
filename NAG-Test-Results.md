@@ -1,9 +1,9 @@
-Current Results for 6.2 build 6207
-ctest -R CMP
-189 apparent test failures out of 1567
+3 Mar 2018: Current results  for `ctest -R CMP` using NAG 6.2 build 6207
+
+    189 apparent test failures out of 1567
 
 ## Triage of the Test Failures
-
+Here is a break down of the test failures and their cause.
 ### Invalid Code
 * class_assign_1.f08 (WHY?)
 * defined_assignment_5.f90 ([#8](https://github.com/nncarlson/gfortran.dg/issues/8), [PR84093](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84093))
@@ -35,7 +35,7 @@ NAG rejects, and I'm inclined to agree. Requires more study of the standard.
 * unlimited_polymorphic_18.f90
 
 #### Polymorphic variable in namelist
-I see prohibition in the standard, but NAG objects.
+I see no prohibition in the standard, but NAG objects.
 * dtio_27.f90
 * dtio_30.f90
 
@@ -72,8 +72,8 @@ I'm unclear on NAG's level of support of coarrays.
 * coarray/stopped_images_2.f08
 * coarray/subobject_1.f90
 
-### Unsupported Language Features
-#### [F03] pointer function function result
+### Unsupported Standard Language Features
+#### [F03] Pointer function function result
 * proc_ptr_12.f90
 * proc_ptr_result_1.f90
 * proc_ptr_result_3.f90
@@ -128,7 +128,7 @@ I'm unclear on NAG's level of support of coarrays.
 * unlimited_polymorphic_1.f03
 * sizeof_4.f90
 
-### GFortran Language Extensions
+### Unsupported GFortran Language Extensions
 #### Intrinsic Functions
 * backtrace_1.f90 (backtrace)
 * boz_11.f90 (complex intrinsic)
@@ -209,7 +209,7 @@ I'm unclear on NAG's level of support of coarrays.
 * unf_io_convert_3.f90 (OPEN CONVERT= specifier)
 * unlimited_polymorphic_14.f90 (hollerith, INCIDENTAL)
 
-### Implementation Details
+### GFortran-Specific Implementation Details
 * fmt_g0_5.f08 (generate NaN/Inf by zero division in constant expression)
 * inquire_9.f90 (invalid external file unit detected at run time, not compile time)
 * integer_exponentiation_3.F90 (raise to 0 power)

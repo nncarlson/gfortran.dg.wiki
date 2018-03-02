@@ -1,4 +1,4 @@
-3 Mar 2018: Current results  for `ctest -R CMP` using NAG 6.2 build 6207
+2 Mar 2018: Current results  for `ctest -R CMP` using NAG 6.2 build 6207
 
     189 apparent test failures out of 1567
 
@@ -19,9 +19,9 @@ Here is a break down of the test failures and their cause.
 * proc_ptr_comp_45.f90 ([#23](https://github.com/nncarlson/gfortran.dg/issues/23))
 
 ### NAG Compiler Errors
-* dtio_8.f90
-* dtio_9.f90
-* extends_4.f03
+* dtio_8.f90 ([reported test case](https://github.com/nncarlson/fortran-compiler-tests/blob/master/nag-bugs/nag-20180204d.f90))
+* dtio_9.f90 ([reported test case](https://github.com/nncarlson/fortran-compiler-tests/blob/master/nag-bugs/nag-20180204e.f90))
+* extends_4.f03 ([reported test case](https://github.com/nncarlson/fortran-compiler-tests/blob/master/nag-bugs/nag-20180203c.f90))
 * interface_12.f90 ([reported test case](https://github.com/nncarlson/fortran-compiler-tests/blob/master/nag-bugs/nag-20180203e.f90))
 * pdt_25.f03 ([reported test case](https://github.com/nncarlson/fortran-compiler-tests/blob/master/nag-bugs/nag-20180205b.f90))
 * proc_ptr_comp_pass_5.f90 ([reported test case](https://github.com/nncarlson/fortran-compiler-tests/blob/master/nag-bugs/nag-20180204a.f90))
@@ -73,7 +73,7 @@ I'm unclear on NAG's level of support of coarrays.
 * coarray/stopped_images_2.f08
 * coarray/subobject_1.f90
 
-### Unsupported Standard Language Features
+### Unsupported Standard Fortran Features
 #### [F03] Pointer function function result
 * proc_ptr_12.f90
 * proc_ptr_47.f90
@@ -207,7 +207,11 @@ I'm unclear on NAG's level of support of coarrays.
 * hollerith4.f90 (deleted Fortran feature)
 * hollerith6.f90 (deleted Fortran feature)
 * ieee/ieee_7.f90 (allow no args to SELECTED_REAL_KIND)
+* integer_exponentiation_3.F90 (raise to 0 power)
 * namelist_use.f90 (extend namelist acquired by USE; see [#3](https://github.com/nncarlson/gfortran.dg/issues/3))
+* oldstyle_1.f90 (non-standard data initialization)
+* open_access_append_1.f90 (value for OPEN ACCESS= specifier)
+* open_access_append_2.f90 (value for OPEN ACCESS= specifier)
 * real_index_1.f90 (real array subscripts)
 * unf_io_convert_2.f90 (OPEN CONVERT= specifier)
 * unf_io_convert_3.f90 (OPEN CONVERT= specifier)
@@ -216,13 +220,9 @@ I'm unclear on NAG's level of support of coarrays.
 ### GFortran-Specific Implementation Details
 * fmt_g0_5.f08 (generate NaN/Inf by zero division in constant expression)
 * inquire_9.f90 (invalid external file unit detected at run time, not compile time)
-* integer_exponentiation_3.F90 (raise to 0 power)
 * iomsg_1.f90 (invalid value for STATUS= specifier detected at run time, not compile time)
 * iostat_2.f90 (invalid value for STATUS= specifier detected at run time, not compile time)
 * ishft_2.f90 (integer overflow detected at run time, not compile time)
-* oldstyle_1.f90 (non-standard data initialization)
-* open_access_append_1.f90 (value for OPEN ACCESS= specifier)
-* open_access_append_2.f90 (value for OPEN ACCESS= specifier)
 * open_negative_unit_1.f90 (run time error detection, not compile time)
 * pr20163-2.f (invalid STATUS= specifier value detected at run time, not compile time)
 * transfer_simplify_4.f90 (representation of logical values)

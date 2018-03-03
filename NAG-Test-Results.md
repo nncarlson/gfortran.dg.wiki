@@ -29,14 +29,14 @@ Here is a break down of the test failures and their cause.
 
 ### Undecided
 #### [F03] non-allocatable, non-pointer explicit shape polymorphic dummy array
-NAG rejects, and I'm inclined to agree. Requires more study of the standard.
+NAG rejects, and I'm inclined to agree. Requires more study of the standard. See [#25](https://github.com/nncarlson/gfortran.dg/issues/25).
 * class_to_type_1.f03
 * finalize_15.f90
 * type_to_class_1.f03
 * unlimited_polymorphic_18.f90
 
 #### Polymorphic variable in namelist
-I see no prohibition in the standard, but NAG objects.
+I see no prohibition in the standard, but NAG objects. See [#26](https://github.com/nncarlson/gfortran.dg/issues/26).
 * dtio_27.f90
 * dtio_30.f90
 
